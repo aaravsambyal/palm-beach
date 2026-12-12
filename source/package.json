@@ -1,0 +1,14 @@
+{
+  "name":"palm-shift",
+  "version":"1.0.0",
+  "private":true,
+  "description":"Three.js open-world coastal driving game",
+  "scripts":{
+   "models":"node generate.mjs",
+   "build":"esbuild game.js --bundle --minify --outfile=public/game.js",
+   "start":"python3 -m http.server 3000 --directory public",
+   "package":"npm run models && npm run build && python3 package.py"
+  },
+  "dependencies":{"three":"0.174.0"},
+  "devDependencies":{"esbuild":"0.28.2"}
+}

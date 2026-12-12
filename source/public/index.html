@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Palm Shift • Ocean Drive</title><link rel="stylesheet" href="style.css"><link rel="icon" href="data:,">
+</head><body>
+<canvas id="view"></canvas>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="camerai" viewBox="0 0 24 24"><path d="M3 6.5h4L9.5 4h5L17 6.5h4a1 1 0 011 1v11a1 1 0 01-1 1H3a1 1 0 01-1-1v-11a1 1 0 011-1Z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="soundi" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/><path d="M16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="pausei" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4.4" stroke-linecap="butt"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M12 23S3 13 3 10a9 9 0 1 1 18 0c0 4-9 13-9 13m0-10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7"/></symbol>
+<symbol id="car" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M3 10l2-5q.5-1 2-1h10q1.5 0 2 1l2 5 1 2v7h-4v-2H6v2H2v-7Zm2.7-.6h12.6l-1.6-3.3H7.3ZM4 12v2h4v-2Zm12 0v2h4v-2Z"/></symbol>
+<symbol id="sunicon" viewBox="0 0 40 40"><defs><linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#fff48c"/><stop offset=".49" stop-color="#ff875b"/><stop offset="1" stop-color="#ff3283"/></linearGradient><clipPath id="disc"><circle cx="20" cy="20" r="19"/></clipPath></defs><path fill="url(#dusk)" stroke="none" clip-path="url(#disc)" d="M0 0h40v18H0zm0 19h40v3H0zm0 4.5h40v3H0zm0 5h40v2.5H0zm0 5h40v2H0zm0 4h40v2H0z"/></symbol>
+</defs></svg>
+<main id="hud">
+<section id="top">
+<div class="logo"><svg><use href="#sunicon"/></svg>PALM<span>SHIFT</span></div>
+<div id="job"><div id="number"></div><div id="task"></div></div>
+</section>
+<nav>
+<div id="stats"><strong><em>$</em><span id="money">0</span></strong><div>HEAT</div><span id="heat"><i></i><i></i><i></i></span></div>
+<button id="cam" title="Switch camera (C)" aria-label="Switch camera"><svg><use href="#camerai"/></svg></button>
+<button id="audio" title="Sound (M)" aria-label="Sound"><svg><use href="#soundi"/></svg></button>
+<button id="pause" title="Pause & controls (Esc)" aria-label="Pause"><svg><use href="#pausei"/></svg></button>
+</nav>
+<div id="marker"><span><svg><use href="#car"/></svg></span><b></b></div>
+<div id="notice"></div>
+<div id="location"><canvas id="map" width="420" height="420"></canvas><div><svg><use href="#pin"/></svg><span id="street">Ocean Drive</span></div></div>
+<div id="speed"><b>00</b><span>MPH</span><div><i></i></div></div>
+<button id="action"></button>
+<div id="help"></div>
+<div id="touch"><div id="stick"><i></i></div><div id="pedals"><button data-key="Space">Jump</button><button data-key="ShiftLeft">Run</button><button data-key="KeyS">▼</button><button data-key="KeyW">▲</button></div></div>
+</main>
+<aside id="menu" hidden>
+<div class="dialog">
+<div class="logo"><svg><use href="#sunicon"/></svg>PALM<span>SHIFT</span></div>
+<h1>Paused</h1>
+<div id="bindings"></div>
+<button id="time">Sky <span>Sunset</span></button>
+<button id="music">Palm FM · Synthwave <span>Off</span></button>
+<button id="free">Switch to free camera</button>
+<button id="reset">Return to Ocean Drive</button>
+<button id="resume">Resume</button>
+<a href="palm-shift.zip" download>Download game &amp; source</a>
+</div></aside>
+<div id="load"><div class="logo"><svg><use href="#sunicon"/></svg>PALM<span>SHIFT</span></div><div id="loading">Loading Ocean Drive…</div></div>
+<script defer src="game.js"></script></body></html>
